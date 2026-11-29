@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 06:13:04",
+  "generated_at": "2026-11-29 08:08:34",
   "total": 223,
   "counts": {
     "ok": 94,
@@ -8,7 +8,7 @@
     "unverified": 129
   },
   "last_check": "2026-11-29 06:13:04",
-  "last_search": "2026-11-28 07:57:24",
+  "last_search": "2026-11-29 07:57:32",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -2020,16 +2020,6 @@
   ],
   "replacements": [
     {
-      "name": "CCTV 8K 超",
-      "old_url": "http://107.150.52.50:82/live/cctv8k.m3u8",
-      "new_url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "at": "2026-11-18 07:57:19",
-      "reason": "search-new: 更快 2299ms -> 559ms",
-      "source": "zilong7728",
-      "resolution": "1920x1080",
-      "open_ms": 559
-    },
-    {
       "name": "东方卫视",
       "old_url": "https://outlivecloud-cdn.ysp.cctv.cn/4A8E657B7770E2B254DFF337B9460A7C9A9560BD68871D9D3B9209D2A72078F68BE51014A60616B5A8E101232840A3F804804DA3057AFF46082245814D7922092480725AD3CB7B1BDB4AFE80DC718151D0FFFA29692FBB7410DD6C555C1AAF4E2D6B385CB34996851C74EDE4BDE7A6737DFFE7CCD5C26FEBC0203B9F01B882A9AD2B681F1680ABD59AA69F16CB3A8D3D2758BD9394DDD6039835DEDD735DE233/2024054503.m3u8?from=player&svrtime=1794987020&pid=600002483&cdn=5401",
       "new_url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
@@ -2218,6 +2208,16 @@
       "source": "zilong7728",
       "resolution": "1920x1080",
       "open_ms": 1146
+    },
+    {
+      "name": "台视新闻",
+      "old_url": "https://hami.gxdx.org/hami/1565.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1",
+      "new_url": "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
+      "at": "2026-11-29 07:57:32",
+      "reason": "search-new: 更快 6125ms -> 411ms",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 411
     }
   ],
   "deletion_requests": [
