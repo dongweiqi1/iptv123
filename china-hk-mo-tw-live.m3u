@@ -1,4 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
+# 2026-11-30 08:02 搜源替换（更快/更清）：Pet Club TV 更快 5299ms -> 3160ms，新源 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8（zilong7728，两时点核验通过）
 # 2026-11-29 08:05 搜源替换（更快/更清）：台视新闻 更快 6125ms -> 411ms，新源 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8（zilong7728，两时点核验通过）
 # 2026-11-27 08:00 搜源替换（更快/更清）：TRACE Sport Stars 更快 7269ms -> 1146ms，新源 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8（zilong7728，两时点核验通过）
 # 2026-11-27 07:59 搜源替换（更快/更清）：TVBS 更快 1907ms -> 343ms，新源 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8（iptv-org-tw，两时点核验通过）
@@ -441,7 +442,7 @@ https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/ch
 #EXTINF:-1 tvg-name="韩国EBS少儿" group-title="海外综合" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E9%9F%A9%E5%9B%BDEBS%E5%B0%91%E5%84%BF.png",韩国EBS少儿
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 #EXTINF:-1 tvg-name="Pet Club TV" group-title="海外综合" tvg-id="430256" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/Pet%20Club%20TV.png",Pet Club TV
-https://hami.gxdx.org/hami/1876.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="Wild Earth" group-title="海外综合" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/Wild%20Earth.png",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1 tvg-name="台视财经" group-title="新闻频道" tvg-id="456646" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86%E8%B4%A2%E7%BB%8F.png",台视财经
