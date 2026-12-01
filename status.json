@@ -1,134 +1,17 @@
 {
-  "generated_at": "2026-11-30 20:11:14",
+  "generated_at": "2026-12-01 06:09:32",
   "total": 223,
   "counts": {
-    "ok": 66,
+    "ok": 58,
     "replaced": 0,
     "dead": 0,
-    "unverified": 157
+    "unverified": 165
   },
-  "last_check": "2026-11-30 20:11:14",
+  "last_check": "2026-12-01 06:09:32",
   "last_search": "2026-11-30 07:57:11",
   "channels": [
     {
       "name": "CCTV-1 综合",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 9775,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-2 财经",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 9167,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-3 综艺",
-      "group": "央视频道",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1988)",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-4 中文国际",
-      "group": "央视频道",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1988)",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-5 体育",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 9408,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-5+ 体育赛事",
-      "group": "央视频道",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1988)",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-6 电影",
-      "group": "央视频道",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1781)",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-7 国防军事",
-      "group": "央视频道",
-      "status": "unverified",
-      "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(1988)",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-8 电视剧",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 8072,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-9 纪录",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 7008,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-10 科教",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 7738,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-11 戏曲",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 8676,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-12 社会与法",
-      "group": "央视频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 6963,
-      "note": "",
-      "bad_days": 0
-    },
-    {
-      "name": "CCTV-13 新闻",
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
@@ -137,11 +20,128 @@
       "bad_days": 0
     },
     {
+      "name": "CCTV-2 财经",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 9079,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 8799,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "group": "央视频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(1609)",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-5 体育",
+      "group": "央视频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(1988)",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "group": "央视频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(1609)",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-6 电影",
+      "group": "央视频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(1375)",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "group": "央视频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(1609)",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 6625,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 7628,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-10 科教",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 8353,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 8338,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 6303,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "CCTV-13 新闻",
+      "group": "央视频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 8177,
+      "note": "",
+      "bad_days": 0
+    },
+    {
       "name": "CCTV-14 少儿",
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 9424,
+      "open_ms": 7665,
       "note": "",
       "bad_days": 0
     },
@@ -150,7 +150,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 8845,
+      "open_ms": 8909,
       "note": "",
       "bad_days": 0
     },
@@ -159,7 +159,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5238,
+      "open_ms": 6800,
       "note": "",
       "bad_days": 0
     },
@@ -168,7 +168,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5672,
+      "open_ms": 7027,
       "note": "",
       "bad_days": 0
     },
@@ -177,7 +177,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 8606,
+      "open_ms": 8479,
       "note": "",
       "bad_days": 0
     },
@@ -186,7 +186,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 7645,
+      "open_ms": 7688,
       "note": "",
       "bad_days": 0
     },
@@ -195,7 +195,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 8357,
+      "open_ms": 9084,
       "note": "",
       "bad_days": 0
     },
@@ -204,7 +204,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 7775,
+      "open_ms": 7364,
       "note": "",
       "bad_days": 0
     },
@@ -213,7 +213,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 7709,
+      "open_ms": 7310,
       "note": "",
       "bad_days": 0
     },
@@ -222,7 +222,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3434,
+      "open_ms": 3802,
       "note": "",
       "bad_days": 0
     },
@@ -231,7 +231,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4042,
+      "open_ms": 4518,
       "note": "",
       "bad_days": 0
     },
@@ -240,7 +240,7 @@
       "group": "央视频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2382,
+      "open_ms": 5008,
       "note": "",
       "bad_days": 0
     },
@@ -249,7 +249,7 @@
       "group": "央视频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9843,
+      "open_ms": 9922,
       "note": "ffprobe-unparseable",
       "bad_days": 0
     },
@@ -258,7 +258,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 7201,
+      "open_ms": 4763,
       "note": "",
       "bad_days": 0
     },
@@ -267,7 +267,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "3840x2160",
-      "open_ms": 7701,
+      "open_ms": 9742,
       "note": "",
       "bad_days": 0
     },
@@ -276,7 +276,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 6820,
+      "open_ms": 6937,
       "note": "",
       "bad_days": 0
     },
@@ -285,7 +285,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 7133,
+      "open_ms": 7251,
       "note": "",
       "bad_days": 0
     },
@@ -294,7 +294,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 8354,
+      "open_ms": 7359,
       "note": "",
       "bad_days": 0
     },
@@ -303,7 +303,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4992,
+      "open_ms": 7385,
       "note": "",
       "bad_days": 0
     },
@@ -312,7 +312,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4567,
+      "open_ms": 6511,
       "note": "",
       "bad_days": 0
     },
@@ -321,7 +321,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 6711,
+      "open_ms": 7677,
       "note": "",
       "bad_days": 0
     },
@@ -330,7 +330,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4879,
+      "open_ms": 6081,
       "note": "",
       "bad_days": 0
     },
@@ -339,26 +339,26 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5908,
+      "open_ms": 6216,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "四川卫视",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 6958,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
       "name": "天津卫视",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 3894,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -375,8 +375,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-fetch-failed(empty)",
+      "open_ms": 7608,
+      "note": "http-503",
       "bad_days": 0
     },
     {
@@ -384,7 +384,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9914,
+      "open_ms": 7018,
       "note": "http-503",
       "bad_days": 0
     },
@@ -393,7 +393,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9814,
+      "open_ms": 6890,
       "note": "http-503",
       "bad_days": 0
     },
@@ -402,8 +402,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-fetch-failed(empty)",
+      "open_ms": 5248,
+      "note": "http-503",
       "bad_days": 0
     },
     {
@@ -411,7 +411,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8224,
+      "open_ms": 6231,
       "note": "http-503",
       "bad_days": 0
     },
@@ -420,8 +420,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7553,
-      "note": "http-503",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -429,8 +429,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7868,
-      "note": "http-503",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -447,8 +447,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7592,
-      "note": "http-503",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -456,7 +456,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 5270,
+      "open_ms": 5869,
       "note": "",
       "bad_days": 0
     },
@@ -465,8 +465,8 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8357,
-      "note": "http-503",
+      "open_ms": null,
+      "note": "segment-fetch-failed(empty)",
       "bad_days": 0
     },
     {
@@ -474,7 +474,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7581,
+      "open_ms": 7283,
       "note": "http-503",
       "bad_days": 0
     },
@@ -483,7 +483,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9426,
+      "open_ms": 8432,
       "note": "http-503",
       "bad_days": 0
     },
@@ -492,7 +492,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9787,
+      "open_ms": 7254,
       "note": "http-503",
       "bad_days": 0
     },
@@ -501,7 +501,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9607,
+      "open_ms": 8027,
       "note": "http-503",
       "bad_days": 0
     },
@@ -510,7 +510,7 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8910,
+      "open_ms": 7732,
       "note": "http-503",
       "bad_days": 0
     },
@@ -519,7 +519,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 8190,
+      "open_ms": 8866,
       "note": "",
       "bad_days": 0
     },
@@ -537,7 +537,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1750,
+      "open_ms": 2339,
       "note": "",
       "bad_days": 0
     },
@@ -546,7 +546,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2450,
+      "open_ms": 2029,
       "note": "",
       "bad_days": 0
     },
@@ -555,17 +555,17 @@
       "group": "省级卫视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 7128,
+      "open_ms": 6941,
       "note": "http-503",
       "bad_days": 0
     },
     {
       "name": "南国都市4K",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 7873,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(308)",
       "bad_days": 0
     },
     {
@@ -573,7 +573,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 8816,
+      "open_ms": 8713,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -582,7 +582,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 9832,
+      "open_ms": 6241,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -591,7 +591,7 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 6820,
+      "open_ms": 5630,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
@@ -600,17 +600,17 @@
       "group": "省级卫视",
       "status": "ok",
       "resolution": null,
-      "open_ms": 8924,
+      "open_ms": 9297,
       "note": "直播单核验：播放列表在推进，分片被源站屏蔽、境外仅核到直播单，未抽帧",
       "bad_days": 0
     },
     {
       "name": "石家庄新闻综合",
       "group": "省级卫视",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 7628,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(154)",
       "bad_days": 0
     },
     {
@@ -618,8 +618,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9187,
-      "note": "variant-fetch-failed",
+      "open_ms": 7581,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -627,8 +627,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9454,
-      "note": "variant-fetch-failed",
+      "open_ms": 7308,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -654,8 +654,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8560,
-      "note": "variant-fetch-failed",
+      "open_ms": 9623,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -663,8 +663,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8626,
-      "note": "variant-fetch-failed",
+      "open_ms": 9759,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -672,8 +672,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8819,
-      "note": "fetch-failed(curl: (28) Operation timed out after 12000 milliseconds with 0 bytes received)",
+      "open_ms": 8658,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -681,8 +681,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(662)",
+      "open_ms": 8421,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -690,8 +690,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(662)",
+      "open_ms": 8975,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -699,8 +699,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(662)",
+      "open_ms": 9052,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -708,8 +708,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2390)",
+      "open_ms": 8910,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -717,8 +717,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 8230,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -727,7 +727,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2914)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -735,8 +735,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9557,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -744,8 +744,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6897,
-      "note": "variant-fetch-failed",
+      "open_ms": 8573,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -753,8 +753,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8005,
-      "note": "variant-fetch-failed",
+      "open_ms": 8659,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -798,8 +798,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 6530,
-      "note": "variant-fetch-failed",
+      "open_ms": 8646,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -807,8 +807,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9154,
-      "note": "variant-fetch-failed",
+      "open_ms": 7744,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -816,8 +816,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9344,
-      "note": "variant-fetch-failed",
+      "open_ms": 6203,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -825,8 +825,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "variant-fetch-failed",
+      "open_ms": 6249,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -834,8 +834,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8959,
-      "note": "variant-fetch-failed",
+      "open_ms": 3941,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -870,7 +870,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 1554,
+      "open_ms": 1110,
       "note": "",
       "bad_days": 0
     },
@@ -888,7 +888,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 2715,
+      "open_ms": 1133,
       "note": "",
       "bad_days": 0
     },
@@ -897,8 +897,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 5860,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -906,7 +906,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4555,
+      "open_ms": 1390,
       "note": "",
       "bad_days": 0
     },
@@ -915,8 +915,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9553,
-      "note": "variant-fetch-failed",
+      "open_ms": 5511,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -924,8 +924,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9443,
-      "note": "variant-fetch-failed",
+      "open_ms": 3593,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -933,8 +933,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9444,
-      "note": "variant-fetch-failed",
+      "open_ms": 3725,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -942,8 +942,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 3215,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -987,7 +987,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1280x720",
-      "open_ms": 2322,
+      "open_ms": 816,
       "note": "",
       "bad_days": 0
     },
@@ -996,7 +996,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "720x540",
-      "open_ms": 4153,
+      "open_ms": 2569,
       "note": "",
       "bad_days": 0
     },
@@ -1005,7 +1005,7 @@
       "group": "台湾电视",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 4212,
+      "open_ms": 2858,
       "note": "",
       "bad_days": 0
     },
@@ -1023,8 +1023,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 4875,
-      "note": "variant-fetch-failed",
+      "open_ms": 5723,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1032,8 +1032,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "open_ms": 4020,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1041,8 +1041,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9815,
-      "note": "variant-fetch-failed",
+      "open_ms": 3044,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1050,8 +1050,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 8865,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1060,7 +1060,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1068,8 +1068,8 @@
       "group": "台湾电视",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "open_ms": 8938,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1078,7 +1078,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2396)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1087,7 +1087,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1861)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1096,7 +1096,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1105,7 +1105,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2914)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1114,7 +1114,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2912)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1123,7 +1123,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2428)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1132,7 +1132,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(3100)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1141,7 +1141,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2396)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1150,7 +1150,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1159,7 +1159,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1168,7 +1168,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1177,7 +1177,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1186,7 +1186,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1195,7 +1195,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2238)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1204,7 +1204,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1213,7 +1213,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2384)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1222,7 +1222,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1518)",
+      "note": "segment-too-small(1038)",
       "bad_days": 0
     },
     {
@@ -1231,7 +1231,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1240,7 +1240,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1249,7 +1249,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1258,7 +1258,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1267,7 +1267,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1276,7 +1276,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1285,7 +1285,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1294,7 +1294,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1303,7 +1303,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1312,7 +1312,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1321,7 +1321,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1330,7 +1330,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1488)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1339,7 +1339,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1348,7 +1348,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1357,7 +1357,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1366,7 +1366,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1375,7 +1375,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1384,7 +1384,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1393,7 +1393,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1402,7 +1402,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1411,7 +1411,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1420,7 +1420,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1429,7 +1429,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1438,7 +1438,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1447,7 +1447,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2416)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1465,7 +1465,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1482,17 +1482,17 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 8684,
+      "open_ms": 8284,
       "note": "",
       "bad_days": 0
     },
     {
       "name": "日本-Weathernews",
       "group": "海外综合",
-      "status": "ok",
-      "resolution": "1280x720",
-      "open_ms": 8630,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(976)",
       "bad_days": 0
     },
     {
@@ -1500,7 +1500,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 9377,
+      "open_ms": 9964,
       "note": "",
       "bad_days": 0
     },
@@ -1509,7 +1509,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 8262,
+      "open_ms": 8772,
       "note": "",
       "bad_days": 0
     },
@@ -1518,7 +1518,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 9955,
+      "open_ms": 9071,
       "note": "",
       "bad_days": 0
     },
@@ -1527,7 +1527,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 7852,
+      "open_ms": 8713,
       "note": "",
       "bad_days": 0
     },
@@ -1536,7 +1536,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "960x540",
-      "open_ms": 9551,
+      "open_ms": 8367,
       "note": "",
       "bad_days": 0
     },
@@ -1545,7 +1545,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 9500,
+      "open_ms": 8942,
       "note": "",
       "bad_days": 0
     },
@@ -1555,7 +1555,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(278)",
+      "note": "segment-too-small(270)",
       "bad_days": 0
     },
     {
@@ -1563,7 +1563,7 @@
       "group": "海外综合",
       "status": "ok",
       "resolution": "640x360",
-      "open_ms": 5958,
+      "open_ms": 6229,
       "note": "",
       "bad_days": 0
     },
@@ -1573,16 +1573,16 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(5500)",
+      "note": "segment-too-small(5408)",
       "bad_days": 0
     },
     {
       "name": "Wild Earth",
       "group": "海外综合",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 6782,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(550)",
       "bad_days": 0
     },
     {
@@ -1590,8 +1590,8 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8126,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1599,7 +1599,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 3616,
+      "open_ms": 6543,
       "note": "",
       "bad_days": 0
     },
@@ -1609,7 +1609,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1617,8 +1617,8 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 7866,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1627,7 +1627,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(662)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1636,7 +1636,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1645,7 +1645,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1654,7 +1654,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2427)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1663,7 +1663,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1672,7 +1672,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(658)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1690,7 +1690,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1699,7 +1699,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1708,7 +1708,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1717,7 +1717,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1726,7 +1726,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2597)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1750,10 +1750,10 @@
     {
       "name": "香港-HOY资讯台",
       "group": "新闻频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 8692,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(79)",
       "bad_days": 0
     },
     {
@@ -1761,25 +1761,25 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8504,
+      "open_ms": 9774,
       "note": "variant-fetch-failed",
       "bad_days": 0
     },
     {
       "name": "新加坡-CNA",
       "group": "新闻频道",
-      "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 9687,
-      "note": "",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-too-small(560)",
       "bad_days": 0
     },
     {
       "name": "日本-日视NEWS",
       "group": "新闻频道",
       "status": "ok",
-      "resolution": "1920x1080",
-      "open_ms": 8672,
+      "resolution": "384x216",
+      "open_ms": 9347,
       "note": "",
       "bad_days": 0
     },
@@ -1789,7 +1789,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-bad-content",
+      "note": "segment-too-small(2646)",
       "bad_days": 0
     },
     {
@@ -1797,7 +1797,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 9093,
+      "open_ms": 9839,
       "note": "",
       "bad_days": 0
     },
@@ -1806,7 +1806,7 @@
       "group": "新闻频道",
       "status": "ok",
       "resolution": "1920x1080",
-      "open_ms": 9623,
+      "open_ms": 9631,
       "note": "",
       "bad_days": 0
     },
@@ -1816,7 +1816,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1825,7 +1825,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1834,7 +1834,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2442)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1842,8 +1842,8 @@
       "group": "新闻频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9083,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1860,8 +1860,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "open_ms": 8737,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1870,7 +1870,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1878,8 +1878,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 8415,
-      "note": "fetch-failed(curl: (28) Operation timed out after 12001 milliseconds with 0 bytes received)",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1887,8 +1887,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9468,
-      "note": "variant-fetch-failed",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1897,7 +1897,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1054)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1905,8 +1905,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": null,
-      "note": "segment-too-small(2410)",
+      "open_ms": 9973,
+      "note": "http-530",
       "bad_days": 0
     },
     {
@@ -1915,7 +1915,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1924,7 +1924,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1933,7 +1933,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1942,7 +1942,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2236)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1951,7 +1951,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(566)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1960,7 +1960,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(566)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1968,8 +1968,8 @@
       "group": "体育频道",
       "status": "unverified",
       "resolution": null,
-      "open_ms": 9810,
-      "note": "fetch-failed(curl: (28) Operation timed out after 12002 milliseconds with 0 bytes received)",
+      "open_ms": null,
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1978,7 +1978,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2912)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1987,7 +1987,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(1054)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -1996,7 +1996,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2912)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
@@ -2005,7 +2005,7 @@
       "status": "unverified",
       "resolution": null,
       "open_ms": null,
-      "note": "segment-too-small(2920)",
+      "note": "segment-http-error-page",
       "bad_days": 0
     },
     {
