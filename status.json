@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01 06:09:32",
-  "total": 223,
+  "generated_at": "2026-12-01 08:04:23",
+  "total": 233,
   "counts": {
-    "ok": 58,
+    "ok": 62,
     "replaced": 0,
     "dead": 0,
-    "unverified": 165
+    "unverified": 171
   },
   "last_check": "2026-12-01 06:09:32",
-  "last_search": "2026-11-30 07:57:11",
+  "last_search": "2026-12-01 07:57:21",
   "channels": [
     {
       "name": "CCTV-1 综合",
@@ -773,6 +773,24 @@
       "resolution": null,
       "open_ms": null,
       "note": "segment-fetch-failed(empty)",
+      "bad_days": 0
+    },
+    {
+      "name": "纬来育乐",
+      "group": "台湾电视",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "纬来体育",
+      "group": "台湾电视",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "",
       "bad_days": 0
     },
     {
@@ -2016,19 +2034,81 @@
       "open_ms": null,
       "note": "segment-bad-content",
       "bad_days": 0
+    },
+    {
+      "name": "台视",
+      "group": "备用频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": 7581,
+      "note": "http-530",
+      "bad_days": 0
+    },
+    {
+      "name": "民视",
+      "group": "备用频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": 8421,
+      "note": "http-530",
+      "bad_days": 0
+    },
+    {
+      "name": "中视",
+      "group": "备用频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": 9623,
+      "note": "http-530",
+      "bad_days": 0
+    },
+    {
+      "name": "华视",
+      "group": "备用频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": null,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "东森超视",
+      "group": "备用频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 1110,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "非凡新闻",
+      "group": "备用频道",
+      "status": "unverified",
+      "resolution": null,
+      "open_ms": null,
+      "note": "segment-http-error-page",
+      "bad_days": 0
+    },
+    {
+      "name": "TVBS亚洲",
+      "group": "备用频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 1390,
+      "note": "",
+      "bad_days": 0
+    },
+    {
+      "name": "台视新闻",
+      "group": "备用频道",
+      "status": "ok",
+      "resolution": "1920x1080",
+      "open_ms": 6543,
+      "note": "",
+      "bad_days": 0
     }
   ],
   "replacements": [
-    {
-      "name": "香港-翡翠台",
-      "old_url": "http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4",
-      "new_url": "http://r.jdshipin.com/n90gt",
-      "at": "2026-11-18 07:57:19",
-      "reason": "search-new: 更快 7398ms -> 1282ms",
-      "source": "zilong7728",
-      "resolution": "3840x2160",
-      "open_ms": 1282
-    },
     {
       "name": "香港-凤凰资讯台",
       "old_url": "http://r.jdshipin.com/0Rp07",
@@ -2218,6 +2298,16 @@
       "source": "zilong7728",
       "resolution": "1920x1080",
       "open_ms": 3160
+    },
+    {
+      "name": "台视新闻",
+      "old_url": "https://live.wcetv.com/hls/master-ttvnews.m3u8",
+      "new_url": "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
+      "at": "2026-12-01 07:57:21",
+      "reason": "search-new: 更快 6543ms -> 591ms",
+      "source": "zilong7728",
+      "resolution": "1920x1080",
+      "open_ms": 591
     }
   ],
   "deletion_requests": [

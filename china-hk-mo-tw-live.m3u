@@ -1,4 +1,5 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/jamsluuuuu/iptv/main/epg.xml"
+# 2026-12-01 08:02 搜源替换（更快/更清）：台视新闻 更快 6543ms -> 591ms，新源 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8（zilong7728，两时点核验通过）
 # 2026-11-30 08:02 搜源替换（更快/更清）：Pet Club TV 更快 5299ms -> 3160ms，新源 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8（zilong7728，两时点核验通过）
 # 2026-11-29 08:05 搜源替换（更快/更清）：台视新闻 更快 6125ms -> 411ms，新源 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8（zilong7728，两时点核验通过）
 # 2026-11-27 08:00 搜源替换（更快/更清）：TRACE Sport Stars 更快 7269ms -> 1146ms，新源 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8（zilong7728，两时点核验通过）
@@ -560,4 +561,4 @@ rtmp://f13h.mine.nu/sat/tv581
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="备用频道" tvg-id="3509" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/TVBS%E4%BA%9A%E6%B4%B2.png",TVBS亚洲
 http://50.7.233.114:8278/Tvbasia/playlist.m3u8
 #EXTINF:-1 tvg-name="台视新闻" group-title="备用频道" tvg-id="456645" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png",台视新闻
-https://live.wcetv.com/hls/master-ttvnews.m3u8
+http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
